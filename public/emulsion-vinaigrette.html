@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emulsion & Vinaigrette Balancer — Savory Calculators</title>
+<meta name="description" content="Balance vinaigrettes (by volume or weight), mayonnaise (checking the ~80% dispersed-phase ceiling), hollandaise, and butter-mounted pan sauces (Chapters 5 & 10).">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme-init.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band"><div class="wrap">
+  <nav class="nav" aria-label="Savory Calculators">
+    <a class="brand" href="index.html">Savory Calculators</a>
+    <a href="brine-salt-scaler.html">Brine & Salt</a>
+    <a href="mother-sauce-roux.html">Mother Sauces</a>
+    <a href="carryover-pull-temp.html">Carryover & Pull</a>
+    <a href="emulsion-vinaigrette.html" aria-current="page">Emulsions</a>
+    <a href="grain-stock-scaler.html">Grains & Stocks</a>
+    <a href="savory-batch-scaler.html">Batch Scaler</a>
+    <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">Dark mode</button>
+  </nav>
+  <h1>Emulsion & Vinaigrette Balancer</h1>
+  <p class="subtitle">Balance vinaigrettes (by volume or weight), mayonnaise (checking the ~80% dispersed-phase ceiling), hollandaise, and butter-mounted pan sauces (Chapters 5 & 10).</p>
+  <div class="read">
+    <div class="dial"><div class="k">Oil / Butter Mass</div><div class="v" id="dFat"></div><div class="t" id="dAcid"></div></div>
+    <div class="dial"><div class="k">Phase Load / Stability</div><div class="v" id="dEmul"></div><div class="t" id="dEmulNote"></div></div>
+  </div>
+  <noscript><p class="warn">These calculators need JavaScript. Every calculation runs locally in your browser.</p></noscript>
+  <div class="warn" id="warn" role="status"></div>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+  <section class="card">
+    <div class="grid-2">
+      <label>Emulsion Type
+        <select id="type">
+          <option value="vinaigrette" selected>Vinaigrette (10.0 / 10.1)</option>
+          <option value="mayonnaise">Mayonnaise (10.2)</option>
+          <option value="hollandaise">Hollandaise (8.0E)</option>
+          <option value="pan_sauce">Butter-Mounted Pan Sauce (9.6 / 10.4)</option>
+        </select>
+      </label>
+      <label>Oil or Butter Mass (g)<input id="fatMass" type="number" min="10" step="5" value="135"></label>
+      <label>Vinaigrette Oil:Acid Ratio<input id="ratio" type="number" min="1" max="6" step="0.25" value="3"></label>
+      <label>Vinaigrette Ratio Basis
+        <select id="ratioMode">
+          <option value="volume" selected>By Volume (3:1 vol ≈ 2.72:1 wt)</option>
+          <option value="weight">By Weight</option>
+        </select>
+      </label>
+      <label>Egg Yolks (mayo / hollandaise)<input id="yolks" type="number" min="1" max="12" step="1" value="1"></label>
+    </div>
+    <table><thead><tr><th>Component</th><th class="num">Amount</th></tr></thead><tbody id="outRows"></tbody></table>
+  </section>
+  <footer>Savory Calculators — companion tools for <em>The Engineering Savory Cookbook</em>. Sibling project: <a href="https://github.com/JohnCarioto/baking-calculators">Baking Calculators</a>. Apache-2.0 License, Copyright 2026 John Carioto. All calculations run locally in your browser.</footer>
+</main>
+<script type="module" src="js/emulsion-vinaigrette.mjs"></script>
+</body>
+</html>

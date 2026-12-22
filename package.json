@@ -1,0 +1,18 @@
+{
+  "name": "savory-calculators",
+  "version": "1.0.0",
+  "description": "Six interactive engineering-grade savory cooking calculators: equilibrium brine and salt scaler, mother sauce and roux ratio, carryover and pull-temp estimator, emulsion and vinaigrette balancer, grain and stock yield scaler, and savory recipe batch scaler.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "John Carioto",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "test:e2e": "node --test \"tests/e2e/*.e2e.mjs\"",
+    "check": "npm test && npm run test:e2e"
+  }
+}

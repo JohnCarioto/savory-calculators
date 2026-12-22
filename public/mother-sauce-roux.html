@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mother Sauce & Roux Ratio Calculator — Savory Calculators</title>
+<meta name="description" content="Size any of the five mother sauces by finished yield, body, and roux color, with simmer-loss compensation and daughter-sauce add-ins (Chapters 4 & 8).">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme-init.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band"><div class="wrap">
+  <nav class="nav" aria-label="Savory Calculators">
+    <a class="brand" href="index.html">Savory Calculators</a>
+    <a href="brine-salt-scaler.html">Brine & Salt</a>
+    <a href="mother-sauce-roux.html" aria-current="page">Mother Sauces</a>
+    <a href="carryover-pull-temp.html">Carryover & Pull</a>
+    <a href="emulsion-vinaigrette.html">Emulsions</a>
+    <a href="grain-stock-scaler.html">Grains & Stocks</a>
+    <a href="savory-batch-scaler.html">Batch Scaler</a>
+    <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">Dark mode</button>
+  </nav>
+  <h1>Mother Sauce & Roux Ratio Calculator</h1>
+  <p class="subtitle">Size any of the five mother sauces by finished yield, body, and roux color, with simmer-loss compensation and daughter-sauce add-ins (Chapters 4 & 8).</p>
+  <div class="read">
+    <div class="dial"><div class="k">Finished Yield</div><div class="v" id="dYield">1000 mL</div><div class="t" id="dLiquid"></div></div>
+    <div class="dial"><div class="k">Thickener / Base</div><div class="v" id="dRoux"></div><div class="t" id="dRouxNote"></div></div>
+  </div>
+  <noscript><p class="warn">These calculators need JavaScript. Every calculation runs locally in your browser.</p></noscript>
+  <div class="warn" id="warn" role="status"></div>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+  <section class="card">
+    <div class="grid-2">
+      <label>Mother Sauce
+        <select id="sauce">
+          <option value="bechamel" selected>Béchamel (8.0A)</option>
+          <option value="veloute">Chicken Velouté (8.0B)</option>
+          <option value="espagnole">Espagnole (8.0C)</option>
+          <option value="tomate">Sauce Tomate (8.0D)</option>
+          <option value="hollandaise">Hollandaise (8.0E)</option>
+        </select>
+      </label>
+      <label>Target Finished Yield (mL)<input id="targetYield" type="number" min="100" step="50" value="1000"></label>
+      <label>Sauce Body (roux sauces)
+        <select id="body">
+          <option value="light">Light (30 + 30 g/L base)</option>
+          <option value="medium" selected>Medium / Nappe (50 + 50 g/L base)</option>
+          <option value="heavy">Heavy (85 + 85 g/L base)</option>
+        </select>
+      </label>
+      <label>Roux Color
+        <select id="rouxColor">
+          <option value="auto" selected>Default for Sauce</option>
+          <option value="white">White (100% power)</option>
+          <option value="blond">Blond (90% power)</option>
+          <option value="brown">Brown (65% power)</option>
+          <option value="dark">Dark (40% power)</option>
+        </select>
+      </label>
+      <label class="check-row"><input id="compensate" type="checkbox" checked> Compensate roux weight for dextrinization</label>
+    </div>
+    <h2>Base Formula</h2>
+    <table><thead><tr><th>Component</th><th class="num">Amount</th></tr></thead><tbody id="outRows"></tbody></table>
+    <h2>Daughter Sauces (add-ins per liter of mother sauce)</h2>
+    <table><thead><tr><th>Daughter</th><th>Derivation</th></tr></thead><tbody id="daughterRows"></tbody></table>
+  </section>
+  <footer>Savory Calculators — companion tools for <em>The Engineering Savory Cookbook</em>. Sibling project: <a href="https://github.com/JohnCarioto/baking-calculators">Baking Calculators</a>. Apache-2.0 License, Copyright 2026 John Carioto. All calculations run locally in your browser.</footer>
+</main>
+<script type="module" src="js/mother-sauce-roux.mjs"></script>
+</body>
+</html>

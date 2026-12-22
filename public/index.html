@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savory Calculators</title>
+<meta name="description" content="Six standalone, zero-dependency calculators for The Engineering Savory Cookbook. Every calculation runs locally in your browser in grams and °F/°C.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme-init.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band"><div class="wrap">
+  <nav class="nav" aria-label="Savory Calculators">
+    <a class="brand" href="index.html" aria-current="page">Savory Calculators</a>
+    <a href="brine-salt-scaler.html">Brine & Salt</a>
+    <a href="mother-sauce-roux.html">Mother Sauces</a>
+    <a href="carryover-pull-temp.html">Carryover & Pull</a>
+    <a href="emulsion-vinaigrette.html">Emulsions</a>
+    <a href="grain-stock-scaler.html">Grains & Stocks</a>
+    <a href="savory-batch-scaler.html">Batch Scaler</a>
+    <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">Dark mode</button>
+  </nav>
+  <h1>Savory Calculators</h1>
+  <p class="subtitle">Six standalone, zero-dependency calculators for The Engineering Savory Cookbook. Every calculation runs locally in your browser in grams and °F/°C.</p>
+  
+  <noscript><p class="warn">These calculators need JavaScript. Every calculation runs locally in your browser.</p></noscript>
+  <div class="warn" id="warn" role="status"></div>
+</div></header>
+<main class="wrap" id="main" tabindex="-1">
+  <section class="hub-grid">
+    <a class="hub-card" href="brine-salt-scaler.html"><span class="badge">Chapter 2</span><h2>Equilibrium Brine &amp; Salt Scaler</h2><p>Dry brines, equilibrium &amp; traditional wet brines, salt cures with fixed 0.25% Curing Salt #1, and lacto-ferments.</p></a>
+    <a class="hub-card" href="mother-sauce-roux.html"><span class="badge">Chapters 4 &amp; 8</span><h2>Mother Sauce &amp; Roux Ratio</h2><p>Scale Béchamel, Velouté, Espagnole, Sauce Tomate, and Hollandaise by yield, body, and roux color with daughter derivations.</p></a>
+    <a class="hub-card" href="carryover-pull-temp.html"><span class="badge">Chapters 3 &amp; 9</span><h2>Carryover &amp; Pull-Temp Estimator</h2><p>Pull temperatures from carryover rise plus USDA FSIS Appendix A (2021) poultry time-temperature hold guidance.</p></a>
+    <a class="hub-card" href="emulsion-vinaigrette.html"><span class="badge">Chapters 5 &amp; 10</span><h2>Emulsion &amp; Vinaigrette Balancer</h2><p>Volume/weight vinaigrettes, mayonnaise dispersed-phase ceiling checks, hollandaise yolk loads, and butter-mounted pan sauces.</p></a>
+    <a class="hub-card" href="grain-stock-scaler.html"><span class="badge">Chapters 6, 7 &amp; 12</span><h2>Grain &amp; Stock Yield Scaler</h2><p>Absorption + evaporation grain water ratios and 50/25/25 mirepoix stock yields.</p></a>
+    <a class="hub-card" href="savory-batch-scaler.html"><span class="badge">Part II Formulas</span><h2>Savory Recipe Batch Scaler</h2><p>Linear gram scaling with Savory % tables and non-linear pan, roast, and salt checkpoint flags.</p></a>
+  </section>
+  <footer>Savory Calculators — companion tools for <em>The Engineering Savory Cookbook</em>. Sibling project: <a href="https://github.com/JohnCarioto/baking-calculators">Baking Calculators</a>. Apache-2.0 License, Copyright 2026 John Carioto. All calculations run locally in your browser.</footer>
+</main>
+<script type="module" src="js/ui-common.mjs"></script>
+</body>
+</html>
